@@ -1,0 +1,45 @@
+{
+  "name": "overwork-brand-portal",
+  "version": "1.0.0",
+  "description": "Complete brand identity, design system, and social media management tools for OVERWORK® — a productivity-focused streetwear brand for Indonesian youth.",
+  "main": "index.html",
+  "scripts": {
+    "start": "python3 -m http.server 8000",
+    "serve": "npx http-server",
+    "build": "echo 'No build process required for static site'",
+    "test": "echo 'No tests configured'",
+    "lint": "echo 'Linting not configured'"
+  },
+  "keywords": [
+    "brand",
+    "design-system",
+    "streetwear",
+    "indonesia",
+    "branding",
+    "documentation",
+    "social-media",
+    "overwork"
+  ],
+  "author": "OVERWORK® Team",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/overwork-brand/portal.git"
+  },
+  "bugs": {
+    "url": "https://github.com/overwork-brand/portal/issues"
+  },
+  "homepage": "https://github.com/overwork-brand/portal#readme",
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  },
+  "dependencies": {},
+  "browserslist": [
+    "> 1%",
+    "last 2 versions",
+    "not dead"
+  ]
+}
